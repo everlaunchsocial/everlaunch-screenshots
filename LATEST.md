@@ -1,11 +1,12 @@
 ﻿# Latest screenshots
 
-Rebuilt automatically whenever new screenshots are filed. Newest day: **2026-12-09** - 1 image(s).
+Rebuilt automatically whenever new screenshots are filed. Newest day: **2026-12-09** - 2 image(s).
 
 Every link below is a direct file. Fetch one to read it; no login, no folder listing needed.
 
 ## Images
 
+- [dup-112802-EverLaunch-350K-Payout-Diagram.png](https://raw.githubusercontent.com/everlaunchsocial/everlaunch-screenshots/main/2026-12-09/dup-112802-EverLaunch-350K-Payout-Diagram.png)
 - [EverLaunch-350K-Payout-Diagram.png](https://raw.githubusercontent.com/everlaunchsocial/everlaunch-screenshots/main/2026-12-09/EverLaunch-350K-Payout-Diagram.png)
 
 ## Earlier days
