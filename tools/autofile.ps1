@@ -23,7 +23,8 @@ Set-Location $repo
 # Only files finished writing (untouched for 10+ seconds)
 $cutoff = (Get-Date).AddSeconds(-10)
 $toolShots = Get-ChildItem -Path $downloads -File |
-             Where-Object { $_.Name -like 'everlaunch-*' -and $_.Extension -in '.png', '.jpg' -and $_.LastWriteTime -lt $cutoff }
+             # -clike: only the simulator's all-lowercase captures. A capital-E 'EverLaunch-...' file is John's own download and must stay put (9 Dec 2026).
+             Where-Object { $_.Name -clike 'everlaunch-*' -and $_.Extension -in '.png', '.jpg' -and $_.LastWriteTime -lt $cutoff }
 $dropShots = Get-ChildItem -Path $walkshots -Include '*.png','*.jpg','*.jpeg' -File -Recurse -Depth 0 |
              Where-Object { $_.LastWriteTime -lt $cutoff }
 
